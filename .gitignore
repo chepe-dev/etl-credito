@@ -1,0 +1,36 @@
+# Entornos virtuales (Virtual Environments)
+venv/
+.venv/
+env/
+ENV/
+bin/
+include/
+lib/
+lib64/
+share/
+pyvenv.cfg
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter Notebooks (Archivos temporales de ejecución)
+.ipynb_checkpoints
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de editores (Opcional, dejas tu VS Code local fuera)
+.vscode/
+.idea/
+
+# Tu entorno virtual específico
+.ficohsa/
+
+# Bases de datos locales de SQLite
+*.db
+data/ficohsa_datos.db
